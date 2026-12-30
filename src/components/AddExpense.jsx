@@ -30,7 +30,7 @@ export default function AddExpense() {
     }
 
     function clickAdd(){
-        axios.post('http://127.0.0.1:8000/addexpense', expenseObject)
+        axios.post('https://expensemanager-6xdx.onrender.com/addexpense', expenseObject)
             .then((res) => {
                 console.log(res.data);
             })
