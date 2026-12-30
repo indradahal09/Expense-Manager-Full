@@ -30,7 +30,7 @@ export default function AddIncome() {
     }
 
     function clickAdd(){
-        axios.post('http://127.0.0.1:8000/addincome', incomeObject)
+        axios.post('https://expensemanager-6xdx.onrender.com/addincome', incomeObject)
             .then((res) => {
                 console.log(res.data);
             })
