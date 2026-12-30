@@ -9,4 +9,7 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react(), tailwindcss()],
+  build: {
+    chunkSizeWarningLimit: 1000
+  }
 })
