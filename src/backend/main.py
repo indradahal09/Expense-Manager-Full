@@ -8,7 +8,8 @@ import datetime
 
 origins = [
     "http://localhost:5173",
-    "https://expense-manager-q9je.onrender.com/"
+    "https://expense-manager-q9je.onrender.com/",
+    "https://expense-manager-q9je.onrender.com"
 ]
 
 @asynccontextmanager
