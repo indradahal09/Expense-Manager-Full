@@ -26,7 +26,7 @@ export default function Chart() {
 
   useEffect(() => {
     const newData = data.map(async (items) => {
-      return await axios.get(`http://127.0.0.1:8000/${items.month}/expense`)
+      return await axios.get(`https://expensemanager-6xdx.onrender.com/${items.month}/expense`)
         .then((res) => {
           return {month: items.month, expense: res.data}
         })
