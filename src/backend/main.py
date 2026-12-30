@@ -7,7 +7,8 @@ from fastapi.middleware.cors import CORSMiddleware
 import datetime
 
 origins = [
-    "http://localhost:5173"
+    "http://localhost:5173",
+    "https://expense-manager-q9je.onrender.com/"
 ]
 
 @asynccontextmanager
