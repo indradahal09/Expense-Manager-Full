@@ -9,7 +9,7 @@ export default function Summary() {
 
     useEffect(() => {
         async function getData() {
-            await axios.get('http://127.0.0.1:8000/getexpense')
+            await axios.get('https://expensemanager-6xdx.onrender.com/getexpense')
                 .then((res) => {
                     setExpenseArray(res.data)
                 })
@@ -20,7 +20,7 @@ export default function Summary() {
 
     useEffect(() => {
         async function getData() {
-            await axios.get('http://127.0.0.1:8000/getincome')
+            await axios.get('https://expensemanager-6xdx.onrender.com/getincome')
                 .then((res) => {
                     setIncomeArray(res.data)
                 })
@@ -31,7 +31,7 @@ export default function Summary() {
 
     useEffect(() => {
         async function getData() {
-            await axios.get('http://127.0.0.1:8000/calculate_expense')
+            await axios.get('https://expensemanager-6xdx.onrender.com/calculate_expense')
                 .then((res) => {
                     setTotalExpense(res.data);
                 })
@@ -42,7 +42,7 @@ export default function Summary() {
 
     useEffect(() => {
         async function getData() {
-            await axios.get('http://127.0.0.1:8000/calculate_income')
+            await axios.get('https://expensemanager-6xdx.onrender.com/calculate_income')
                 .then((res) => {
                     setTotalIncome(res.data);
                 })
